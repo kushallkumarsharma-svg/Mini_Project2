@@ -1,0 +1,30 @@
+{
+ "rows_in_export": 945532,
+ "with_narrative": 318804,
+ "after_min_length": 312605,
+ "after_max_length": 308875,
+ "dropped_pii_pattern": 18,
+ "dropped_duplicate_text": 101400,
+ "dropped_unmapped_product": 0,
+ "eligible": 207457,
+ "eligible_by_desk": {
+  "Credit reporting": 125633,
+  "Debt collection": 22498,
+  "Bank and transfers": 20238,
+  "Cards": 18996,
+  "Mortgage": 6918,
+  "Student loan": 6074,
+  "Vehicle loan": 3907,
+  "Other lending": 3193
+ },
+ "sample_by_desk": {
+  "Credit reporting": 12086,
+  "Debt collection": 2189,
+  "Bank and transfers": 1972,
+  "Cards": 1800,
+  "Mortgage": 664,
+  "Student loan": 617,
+  "Vehicle loan": 377,
+  "Other lending": 295
+ }
+}
