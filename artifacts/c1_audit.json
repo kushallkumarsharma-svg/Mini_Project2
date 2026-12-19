@@ -1,0 +1,35 @@
+{
+  "row_count": 20000,
+  "date_min": "2023-09-01",
+  "date_max": "2024-03-31",
+  "desk_counts": {
+    "Credit reporting": 12086,
+    "Debt collection": 2189,
+    "Bank and transfers": 1972,
+    "Cards": 1800,
+    "Mortgage": 664,
+    "Student loan": 617,
+    "Vehicle loan": 377,
+    "Other lending": 295
+  },
+  "desk_shares": {
+    "Credit reporting": 0.6043,
+    "Debt collection": 0.1095,
+    "Bank and transfers": 0.0986,
+    "Cards": 0.09,
+    "Mortgage": 0.0332,
+    "Student loan": 0.0308,
+    "Vehicle loan": 0.0188,
+    "Other lending": 0.0147
+  },
+  "majority_desk": "Credit reporting",
+  "majority_desk_accuracy": 0.6043,
+  "median_length_chars": 790.0,
+  "p99_length_chars": 4826.0,
+  "mask_XXXX_share": 0.8495,
+  "repeated_first60_exact_rows": 5174,
+  "repeated_first60_case_insensitive_rows": 5319,
+  "stratified_overlap_unique": 460,
+  "stratified_overlap_rows_all": 3838,
+  "stratified_overlap_rows_test": 940
+}
